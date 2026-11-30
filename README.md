@@ -95,6 +95,7 @@ Terraform lets you manage a lot of things in plain-text, including Cloud Assets,
 - [GitBook](https://www.gitbook.com/) - Book publishing platform based on git and markdown.
 - [CriticMarkup](http://criticmarkup.com/) - a way for authors and editors to track changes to documents in plain text.
 - [TextBundle](http://textbundle.org/) - a file format that aims to provide a more seamless user experience when exchanging plain text files, like Markdown or Fountain, between sandboxed applications on MacOS/iOS.
+- [Story Loom](https://hannes-software.com/story-loom/) - Offline screenplay editor with Fountain import and plain-text export for version-controlled drafts (export requires a paid license).
 
 ### Journaling
 - [Journal.TXT](https://journaltxt.github.io/) - Single-Text File Journals.
