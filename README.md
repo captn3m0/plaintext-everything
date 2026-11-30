@@ -153,6 +153,7 @@ Tools that let you manage finances, but keep your books in plain-text.
 - [transity](https://github.com/feramhq/transity#list-of-features--todos) - A transaction-first plain-text account tool that uses YAML to store your transactions.
 - [tackler](https://tackler.e257.fi/)
 - ~~[plainbudget](https://galvez.github.io/plainbudget/) - Minimalist plaintext budgeting tool.~~
+- [au-ato-bas-gst-payg-ftc-cli](https://github.com/hanzili/au-ato-bas-gst-payg-ftc-cli) - Zero-dependency Node.js CLI for plain-text/CSV Australia ATO BAS preparation: 10% GST (G1–G11, 1A/1B) whole-dollar truncation, $69,674 Luxury Car Limit ($6,334 cap), PAYG W1–W5 (47% No-ABN W4), 5A/5B, Fuel Tax Credits 7D (50.8c/20.3c), ABN Mod-89 validation, and balanced $0.00 ICA clearing journal entries.
 
 ## Typesetting
 
